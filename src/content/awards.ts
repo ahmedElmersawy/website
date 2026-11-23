@@ -19,6 +19,15 @@ export const awards: Award[] = [
       "Awarded alongside a poster presentation of Hydra, a DPO-based multi-objective code optimization framework, at the 63rd Design Automation Conference.",
   },
   {
+    id: "purdue-urc-presentation-distinction",
+    tier: "secondary",
+    title: "Presentation with Distinction",
+    org: "Purdue Spring Undergraduate Research Conference",
+    date: "2026",
+    description:
+      "Awarded a Presentation with Distinction at the 2026 Spring Undergraduate Research Conference for the presentation \"SysLLMatic: Large Language Models are Software System Optimizers.\"",
+  },
+  {
     id: "ims-connect-fellow",
     tier: "secondary",
     title: "IMS Connect Project Fellow",

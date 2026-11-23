@@ -121,6 +121,7 @@ export const skills: { category: string; items: string[] }[] = [
 
 export const resumeAwards = [
   "DAC Young Fellowship (Design Automation Conference, 2026)",
+  "Presentation with Distinction, Purdue Spring Undergraduate Research Conference 2026",
   "ECE Dean's List & Semester Honors, Purdue University",
   "IMS Connect Project Fellow, IEEE International Microwave Symposium",
   "NSF Grant Award",
