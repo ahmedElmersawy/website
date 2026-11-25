@@ -33,7 +33,7 @@ export const professionalExperience: ExperienceEntry[] = [
     role: "AI Systems Engineer",
     org: "Federal Working Group",
     location: "Washington, DC",
-    date: "06/2026 - Present",
+    date: "07/2026 - Present",
     details: [
       "Architect and develop AI-powered systems to automate operational workflows in healthcare and construction, translating business requirements into deployable software solutions.",
       "Build document intelligence pipelines using LLMs, OCR, and structured data extraction to process unstructured documents, identify relevant information, and automate data entry and classification.",
