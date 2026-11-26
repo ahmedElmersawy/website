@@ -74,7 +74,7 @@ export const teachingExperience: ExperienceEntry[] = [
     date: "01/2026 - 05/2026",
     details: [
       "ECE 57000, Artificial Intelligence (graduate-level): held weekly office hours, evaluated assignments and examinations, and assessed final project presentations for methodological rigor and experimental design.",
-      "ECE 20800, Electrical Engineering Lab II: mentored students in circuit design, measurement, and hardware debugging.",
+      "ECE 20008, Electrical Engineering Fundamentals II Lab: mentored students in circuit design, measurement, and hardware debugging.",
     ],
   },
 ];

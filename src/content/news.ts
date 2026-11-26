@@ -44,7 +44,7 @@ export const news: NewsItem[] = [
   },
   {
     date: "Jan 2026",
-    text: "Teaching assistant for ECE 57000 (graduate Artificial Intelligence) and ECE 20800 at Purdue.",
+    text: "Teaching assistant for ECE 57000 (graduate Artificial Intelligence) and ECE 20008 at Purdue.",
   },
   {
     date: "Sep 2025",
