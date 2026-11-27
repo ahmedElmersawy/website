@@ -70,11 +70,11 @@ export const awards: Award[] = [
     description: "Recipient of the EESAT Student Program Award.",
   },
   {
-    id: "ieee-comsoc-grant",
+    id: "ieee-cs-grant",
     tier: "secondary",
-    title: "IEEE Communications Society Grant Award",
-    org: "IEEE Communications Society",
-    description: "Recipient of an IEEE Communications Society grant award.",
+    title: "IEEE Computer Society Grant Award",
+    org: "IEEE Computer Society",
+    description: "Recipient of an IEEE Computer Society grant award.",
   },
   {
     id: "ece-deans-list",
