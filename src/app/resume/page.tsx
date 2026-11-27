@@ -7,6 +7,7 @@ import {
   professionalExperience,
   researchExperience,
   teachingExperience,
+  leadership,
   skills,
   resumeAwards,
   resumePdfUrl,
@@ -97,6 +98,7 @@ export default function ResumePage() {
         </ol>
       </div>
       <ExperienceBlock title="Teaching Experience" entries={teachingExperience} />
+      <ExperienceBlock title="Leadership & Service" entries={leadership} />
 
       <div className="mb-12">
         <h2 className="mb-5 text-xl font-medium text-ink">

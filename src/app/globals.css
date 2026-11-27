@@ -4,9 +4,9 @@
   /* Warm editorial light theme. Token names "navy"/"navy-light"/"navy-border"
      are legacy from an earlier dark palette - kept to avoid renaming every
      usage - but now resolve to warm cream/charcoal tones. */
-  /* Palette: background #F7F6F2, text #292B28, accent #777D68 (sage),
+  /* Palette: background #FFFFFF, text #292B28, accent #777D68 (sage),
      surface #E7E5DE. Other tones are derived from these. */
-  --color-paper: #f7f6f2;
+  --color-paper: #ffffff;
   --color-navy: #efeee9;
   --color-navy-light: #e7e5de;
   --color-navy-border: #d9d6cd;
