@@ -42,7 +42,7 @@ function ExperienceBlock({
               <span className="font-mono text-xs text-muted-dim">{entry.date}</span>
             </div>
             <p className="text-sm font-medium text-muted">
-              {entry.org ?? entry.institution} · {entry.location}
+              {[entry.org ?? entry.institution, entry.location].filter(Boolean).join(" · ")}
             </p>
             {entry.details && (
               <ul className="mt-2 space-y-1.5">

@@ -26,6 +26,13 @@ export const education: EducationEntry[] = [
       "Selected graduate-level coursework (all A/A+): Artificial Intelligence, Machine Learning, Data Mining, Advanced Computer Networks, Natural Language Processing, Operations Research & Optimization, Applied Quantum Computing.",
     ],
   },
+  {
+    degree: "High School Diploma",
+    institution: "Mathematics",
+    location: "",
+    date: "",
+    details: ["Valedictorian", "Top 0.029% Nationwide"],
+  },
 ];
 
 export const professionalExperience: ExperienceEntry[] = [
