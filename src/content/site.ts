@@ -11,7 +11,7 @@ export const site = {
     github: "https://github.com/ahmedElmersawy",
     linkedin: "https://www.linkedin.com/in/ahmed-elmersawy/",
   },
-  location: "Washington, DC",
+  location: "McLean, VA",
 } as const;
 
 export const navItems = [
