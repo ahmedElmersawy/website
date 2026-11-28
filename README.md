@@ -1,4 +1,4 @@
-# Ahmed Elmersawy — Personal Site
+# Ahmed Elmersawy - Personal Site
 
 Next.js 15 (App Router) + TypeScript + Tailwind CSS v4 + Framer Motion +
 React Three Fiber. Dark-mode-default personal/research site with an
