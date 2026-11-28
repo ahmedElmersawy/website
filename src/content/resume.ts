@@ -31,7 +31,7 @@ export const education: EducationEntry[] = [
     institution: "Mathematics",
     location: "",
     date: "",
-    details: ["Valedictorian", "Top 0.029% Nationwide"],
+    details: ["Valedictorian", "Top 0.19% Nationwide"],
   },
 ];
 
@@ -168,7 +168,7 @@ export const resumeAwards = [
   "DAC Young Fellow, Design Automation Conference (2026, Los Angeles, CA)",
   "Presentation with Distinction, Purdue Spring Undergraduate Research Conference (2026)",
   "PEARC26 Student Program Fellow (2026)",
-  "Top 200 of 700,000+, Thanaweya Amma, Egyptian national secondary exam (2021)",
+  "Top 200 of 100,000+, Thanaweya Amma, Egyptian national secondary exam (2021)",
   "IMS Connect Project Fellow",
   "NSF Grant Award",
   "EESAT Student Program Award",
