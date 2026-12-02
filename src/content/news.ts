@@ -20,7 +20,7 @@ export const news: NewsItem[] = [
   },
   {
     date: "Jul 2026",
-    text: "Joined Federal Working Group as an AI Systems Engineer in McLean, VA.",
+    text: "Joined Federal Working Group as an AI Systems Engineer in Arlington, VA.",
   },
   {
     date: "Jul 2026",

@@ -38,8 +38,8 @@ export const education: EducationEntry[] = [
 export const professionalExperience: ExperienceEntry[] = [
   {
     role: "AI Systems Engineer",
-    org: "Federal Working Group",
-    location: "McLean, VA",
+    org: "Federal Working Group, Inc. (FWG)",
+    location: "Arlington, VA",
     date: "07/2026 - Present",
     details: [
       "Build document-intelligence pipelines (LLMs, OCR, structured extraction) and AI agents that automate workflows in healthcare and construction.",

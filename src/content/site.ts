@@ -1,7 +1,7 @@
 export const site = {
   name: "Ahmed Elmersawy",
   degree: "AI Systems Engineer",
-  university: "Federal Working Group",
+  university: "Federal Working Group, Inc. (FWG)",
   tagline:
     "I build AI systems that learn to optimize software across competing goals (speed, memory, and energy) and study the fundamental training dynamics that determine when those systems can learn at all.",
   shortBio:
@@ -11,7 +11,7 @@ export const site = {
     github: "https://github.com/ahmedElmersawy",
     linkedin: "https://www.linkedin.com/in/ahmed-elmersawy/",
   },
-  location: "McLean, VA",
+  location: "Arlington, VA",
 } as const;
 
 export const navItems = [
